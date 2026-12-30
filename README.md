@@ -45,19 +45,21 @@ Este projeto implementa um sistema de recomendação de músicas baseado em inte
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-repositorio/starting-music.git
-   cd starting-music
+   git clone https://github.com/SameDev/StartingMusicAI.git
+   cd StartingMusicAI
    ```
 
 2. Instale as dependências:
   ```bash
   pip install -r requirements.txt
   ```
-3. Inicie o servidor Flask:
+3. Suba a [StartingMusicAPI](https://github.com/SameDev/StartingMusicAPI) e, em `recommendation.py`, troque `users_api_url` e `songs_api_url` pelo endereço dela. O sistema busca os usuários e as músicas ali ao iniciar.
+
+4. Inicie o servidor Flask:
   ```bash
   python app.py
   ```
-4. O servidor estará rodando em http://localhost:5000. Agora você pode testar as recomendações.
+5. O servidor responde em http://localhost:5000.
 
 ### Endpoint para Recomendação
 - **GET** /recommend: Gera recomendações de músicas para um usuário.
@@ -92,9 +94,10 @@ Resposta de exemplo:
 }
 ```
 
-## Contributing
-- If you'd like to contribute to this project, please fork the repository and use a feature branch. Pull requests are warmly welcome.
+## Como contribuir
 
-## License
+Faça um fork, crie uma branch e abra um pull request.
 
-This project is licensed under the Affero General Public License (AGPL) v3.0 - see the [LICENSE](LICENSE) file for details.
+## Licença
+
+[AGPL 3.0](LICENSE)
